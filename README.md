@@ -2,7 +2,7 @@
 
 Precision nutrition tracking with a food diary, macro targets, micronutrient reports and Gemini analysis.
 
-Live app: https://smart-macro-ai-v1.vercel.app/
+Live app: https://smartmacro.dev/
 
 ## Architecture
 
