@@ -6,6 +6,7 @@ export class RequestError extends Error {
 export function requireAllowedOrigin(origin: unknown): string {
   // Preview origins must be explicitly listed; never trust arbitrary *.vercel.app.
   const allowed = new Set([
+    'https://smartmacro.dev', 'https://www.smartmacro.dev',
     'https://smart-macro-ai-v1.vercel.app',
     'http://localhost:3000', 'http://localhost:5173',
     'http://127.0.0.1:3000', 'http://127.0.0.1:5173',
